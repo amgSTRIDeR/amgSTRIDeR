@@ -3,7 +3,8 @@
 **Software Engineer · Angular & TypeScript · AI & Agentic Development**
 
 I build fast, maintainable web apps and AI-powered developer tools.
-2.5 years at **EPAM Systems** shipping enterprise software for **SAP.com**,
+In web development since 2022: freelance first, then **EPAM Systems** (2023–2026),
+shipping enterprise software for **SAP.com**;
 now focused on LLM applications with the **Claude API** and **Model Context Protocol (MCP)**.
 
 📍 [Montevideo], Uruguay (UTC-3) · 🌎 Open to remote roles ·
@@ -12,7 +13,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 🏆 Selected impact at EPAM (SAP.com)
+## 🏆 Selected impact — EPAM Systems, 2023–2026
 
 - ⚡ Cut initial bundle size by **up to 40%** and Total Blocking Time by **52%** (Angular `@defer`, lazy loading, dependency pruning)
 - 🔎 Architected reusable, embeddable search components with **Coveo** and **OpenSearch**
@@ -25,56 +26,56 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ### Frontend
 
-![Angular](https://img.shields.io/badge/Angular-E74C5C?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-4CADD0?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5B9FD8?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F8E547?style=for-the-badge&logo=javascript&logoColor=black)
-![RxJS](https://img.shields.io/badge/RxJS-C8479B?style=for-the-badge&logo=reactivex&logoColor=white)
-![NgRx](https://img.shields.io/badge/NgRx-8B5BA6?style=for-the-badge&logo=redux&logoColor=white)
-![Angular Material](https://img.shields.io/badge/Angular%20Material-E74C5C?style=for-the-badge&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=redux&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Angular%20Material-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![WCAG](https://img.shields.io/badge/WCAG-555555?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML5-E8652A?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-3B8AC4?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-D689C9?style=for-the-badge&logo=sass&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 ### Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-52A846?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E85B6F?style=for-the-badge&logo=nestjs&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-7554A3?style=for-the-badge&logo=sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-6848A5?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A3?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-B94A48?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### APIs & Integrations
 
 ![REST API](https://img.shields.io/badge/REST%20API-555555?style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-D932A2?style=for-the-badge&logo=graphql&logoColor=white)
-![Coveo](https://img.shields.io/badge/Coveo-1372EC?style=for-the-badge&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-4A90E2?style=for-the-badge&logo=opensearch&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Coveo](https://img.shields.io/badge/Coveo-1372EC?style=for-the-badge)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
 
 ### Testing
 
-![Jest](https://img.shields.io/badge/Jest-D94455?style=for-the-badge&logo=jest&logoColor=white)
-![Jasmine](https://img.shields.io/badge/Jasmine-9E5B96?style=for-the-badge&logo=jasmine&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-45C951?style=for-the-badge&logo=playwright&logoColor=white)
-![Karma](https://img.shields.io/badge/Karma-7BC241?style=for-the-badge&logo=karma&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Karma](https://img.shields.io/badge/Karma-56C5A8?style=for-the-badge&logo=karma&logoColor=white)
 
 ### Cloud & Development Tools
 
-![AWS](https://img.shields.io/badge/AWS-555555?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F47D4C?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-505050?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-5B9FE8?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### AI Development Tools
 
@@ -83,7 +84,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ![MCP](https://img.shields.io/badge/MCP-555555?style=for-the-badge)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-555555?style=for-the-badge)
 ![Tool Use](https://img.shields.io/badge/Tool%20Use-555555?style=for-the-badge)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-505050?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ---
 
@@ -108,16 +109,18 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ---
 
 <!-- stats start -->
-  ![GitHub Stats](docs/stats.svg)
-
-![Technology Stack](docs/thumbnails/technology-stack.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/stats-light.svg">
+  <img alt="GitHub Stats" src="docs/stats.svg">
+</picture>
 <!-- stats end -->
 
 ---
 
 ## 🚀 Educational Projects
 
-Projects were developed in 2022-2023 independently without AI assistance during education in Rolling Scopes School. Recently published on GitHub with AI support for documentation. Current work involves closed-source enterprise applications (NDA-restricted).
+RS School projects (2022–2023). My commercial work is under NDA and not publicly available.
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
@@ -200,8 +203,6 @@ Projects were developed in 2022-2023 independently without AI assistance during 
 
 ## 🌐 Languages
 
-![English-C1](https://img.shields.io/badge/English-9B7BA8?style=for-the-badge&logoColor=white)![C1%20(IELTS%202023)-555555](https://img.shields.io/badge/C1%20(IELTS%202023)-555555?style=for-the-badge&logoColor=white)
-
-![Russian-Native](https://img.shields.io/badge/Russian-6B8DC3?style=for-the-badge&logoColor=white)![Native-555555](https://img.shields.io/badge/Native-555555?style=for-the-badge&logoColor=white)
-
-![Spanish-A2](https://img.shields.io/badge/Spanish-E8C547?style=for-the-badge&logoColor=black)![A2-555555](https://img.shields.io/badge/A2-555555?style=for-the-badge&logoColor=white)
+![English: C1 (IELTS 2023)](https://img.shields.io/badge/English-C1%20%28IELTS%202023%29-2F81F7?style=for-the-badge)
+![Russian: Native](https://img.shields.io/badge/Russian-Native-2F81F7?style=for-the-badge)
+![Spanish: A2](https://img.shields.io/badge/Spanish-A2-2F81F7?style=for-the-badge)
