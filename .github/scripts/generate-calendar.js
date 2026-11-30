@@ -11,35 +11,7 @@ const headers = {
   Accept: 'application/vnd.github+json'
 }
 
-const githubLanguageColors = {
-  JavaScript: '#FFE844',
-  TypeScript: '#3B7FB5',
-  HTML: '#FF5B5B',
-  CSS: '#4FD47F',
-  SCSS: '#D464E8',
-  PHP: '#FF9500',
-  Shell: '#5BA8E8',
-  Python: '#2FB8E8',
-  Go: '#FFB348',
-  Rust: '#FF6B42',
-  Java: '#4BD4D4',
-  C: '#A8A8A8',
-  'C++': '#E85B7F',
-  Ruby: '#7FD47F',
-  Swift: '#FF8C42',
-  Kotlin: '#A875D4',
-  Dart: '#5FA8FF',
-  Vue: '#FF5B9F',
-  Svelte: '#4FD4A0',
-  Scala: '#E8B548',
-  Lua: '#5B8FE8',
-  Perl: '#FF6B7F',
-  R: '#7FD499',
-  'Objective-C': '#9D7FFF',
-  CoffeeScript: '#FFD17F',
-  Elixir: '#FF5B5B',
-  Haskell: '#3FD4C4'
-}
+const TOTAL_DAYS = 35
 
 const themes = {
   dark: {
@@ -47,14 +19,16 @@ const themes = {
     border: '#30363d',
     text: '#c9d1d9',
     mutedText: '#8b949e',
-    grid: '#30363d'
+    grid: '#30363d',
+    accent: '#39d353'
   },
   light: {
     background: '#ffffff',
     border: '#d0d7de',
     text: '#1f2328',
     mutedText: '#59636e',
-    grid: '#d0d7de'
+    grid: '#d0d7de',
+    accent: '#1a7f37'
   }
 }
 
@@ -83,14 +57,8 @@ async function getRepos() {
   );
 }
 
-async function getLanguages(url) {
-  await new Promise(r => setTimeout(r, 200));
-  const res = await axios.get(url, { headers })
-  return res.data
-}
-
 async function getContributions(repos) {
-  const totalDays = 35
+  const totalDays = TOTAL_DAYS
   const dayCounts = {}
   const now = new Date()
   const startDate = new Date(now)
@@ -167,338 +135,122 @@ async function getContributions(repos) {
     }
   }
 
-  const days = Object.keys(dayCounts)
+  return Object.keys(dayCounts)
     .sort()
-    .map((dayKey) => ({ contributionCount: dayCounts[dayKey] }))
-
-  const weeks = []
-  for (let i = 0; i < days.length; i += 7) {
-    weeks.push({ contributionDays: days.slice(i, i + 7) })
-  }
-
-  return weeks
+    .map((date) => ({ date, count: dayCounts[date] }))
 }
 
-function generateContributionGraph(weeks, offsetX, offsetY, width, height, theme) {
-  const days = []
-  weeks.forEach(week => {
-    week.contributionDays.forEach(day => {
-      days.push(day.contributionCount)
-    })
-  })
+const FONT = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
-  const displayDays = days.slice(-35)
-  const maxContributions = Math.max(...displayDays, 1)
-  
-  const graphWidth = width - 100
-  const graphHeight = height - 60
-  const startX = offsetX + 50
-  const startY = offsetY + 30
-  
-  const stepX = graphWidth / (displayDays.length - 1)
-  
-  // Y axis: 0,1,2,3,4,5,6,7,8,9,10,11-15,16-20,21-30,31+
-  let ySteps = [0,1,2,3,4,5,6,7,8,9,10,15,20,30];
-  if (maxContributions > 30) {
-    ySteps.push(maxContributions);
-  } else {
-    ySteps.push(30);
-  }
-  const N = ySteps.length;
-
-  let points = '';
-  let areaPoints = `${startX},${startY + graphHeight} `;
-  displayDays.forEach((count, i) => {
-    const x = startX + i * stepX;
-    let idx = 0;
-    for (let t = 0; t < N; t++) {
-      if (count >= ySteps[t]) idx = t;
-      else break;
-    }
-    let y;
-    if (idx < N - 1 && ySteps[idx + 1] !== ySteps[idx]) {
-      const frac = (count - ySteps[idx]) / (ySteps[idx + 1] - ySteps[idx]);
-      y = startY + graphHeight - ((idx + frac) / (N - 1)) * graphHeight;
-    } else {
-      y = startY + graphHeight - (idx / (N - 1)) * graphHeight;
-    }
-    points += `${x},${y} `;
-    areaPoints += `${x},${y} `;
-  });
-  areaPoints += `${startX + (displayDays.length - 1) * stepX},${startY + graphHeight}`;
-  
-  let gridLines = ''
-  for (let i = 0; i < N; i++) {
-    const y = startY + graphHeight - (i / (N - 1)) * graphHeight;
-    gridLines += `<line x1="${startX}" y1="${y}" x2="${startX + graphWidth}" y2="${y}" stroke="${theme.grid}" stroke-width="1" opacity="0.3" />`;
-  }
-  
-  for (let i = 0; i < displayDays.length; i += 5) {
-    const x = startX + i * stepX
-    gridLines += `<line x1="${x}" y1="${startY}" x2="${x}" y2="${startY + graphHeight}" stroke="${theme.grid}" stroke-width="1" opacity="0.2" />`
-  }
-  
-  // Custom intervals: 1,2,3,4,5,6-10,11-15,16-20,21-30,31+
-  let yLabels = '';
-  ySteps.forEach((value, idx) => {
-    const y = startY + graphHeight - (idx / (N - 1)) * graphHeight;
-    let label = value;
-    if (idx >= 11 && idx < 12) label = '11–15';
-    else if (idx >= 12 && idx < 13) label = '16–20';
-    else if (idx >= 13 && idx < 14) label = '21–30';
-    else if (idx === 14) label = (maxContributions > 30 ? `${ySteps[N-2]+1}+` : '30');
-    yLabels += `<text x="${startX - 10}" y="${y + 4}" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="${theme.text}">${label}</text>`;
-  });
-  
-  let xLabels = ''
-  const labelIndices = [0, Math.floor(displayDays.length / 2), displayDays.length - 1]
-  labelIndices.forEach(i => {
-    const x = startX + i * stepX
-    const dayLabel = i === 0 ? displayDays.length : i === displayDays.length - 1 ? 1 : Math.floor(displayDays.length / 2)
-    xLabels += `<text x="${x}" y="${startY + graphHeight + 20}" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="${theme.text}">${dayLabel}</text>`
-  })
-  
-
-  let circles = '';
-  displayDays.forEach((count, i) => {
-    const x = startX + i * stepX;
-    let idx = 0;
-    for (let t = 0; t < N; t++) {
-      if (count >= ySteps[t]) idx = t;
-      else break;
-    }
-    let y;
-    if (idx < N - 1 && ySteps[idx + 1] !== ySteps[idx]) {
-      const frac = (count - ySteps[idx]) / (ySteps[idx + 1] - ySteps[idx]);
-      y = startY + graphHeight - ((idx + frac) / (N - 1)) * graphHeight;
-    } else {
-      y = startY + graphHeight - (idx / (N - 1)) * graphHeight;
-    }
-    let fill = theme.grid, r = 2.5, opacity = 0.5, stroke = 'none', strokeWidth = 0;
-    if (count > 0) {
-      if (idx === 0) fill = theme.grid; // 0
-      else if (idx === 1) fill = '#39d353'; // 1
-      else if (idx === 2) fill = '#28a745'; // 2
-      else if (idx === 3) fill = '#2188ff'; // 3
-      else if (idx === 4) fill = '#b392f0'; // 4
-      else if (idx === 5) fill = '#ff7b72'; // 5
-      else if (idx >= 6 && idx <= 10) fill = '#ffb347'; // 6-10
-      else if (idx === 11) fill = '#ff69b4'; // 11-15
-      else if (idx === 12) fill = '#00bfff'; // 16-20
-      else if (idx === 13) fill = '#8a2be2'; // 21-30
-      else fill = '#d2691e'; // 31+
-      r = 3.5; opacity = 1; stroke = theme.background; strokeWidth = 2;
-    }
-    circles += `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${strokeWidth}" opacity="${opacity}" />`;
-  });
-  
-  let svg = `
-    ${gridLines}
-    <polyline points="${areaPoints}" fill="url(#areaGradient)" opacity="0.4" />
-    <polyline points="${points}" fill="none" stroke="#39d353" stroke-width="2.5" stroke-linejoin="round" />
-    ${circles}
-    ${yLabels}
-    ${xLabels}
-    <text x="${startX + graphWidth / 2}" y="${startY + graphHeight + 45}" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="${theme.text}">Days</text>
-    <text x="${startX - 35}" y="${startY + graphHeight / 2}" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="${theme.text}" transform="rotate(-90 ${startX - 35} ${startY + graphHeight / 2})">Contributions</text>
-  `
-  
-  return {
-    svg,
-    width,
-    height
-  }
+function formatDay(isoDate) {
+  const d = new Date(`${isoDate}T00:00:00Z`)
+  return `${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`
 }
 
-function generateLanguages(languages, offsetX, offsetY, maxWidth, theme) {
-  const total = Object.values(languages).reduce((a, b) => a + b, 0)
-
-  if (!total) {
-    return {
-      svg: `<text x="${offsetX}" y="${offsetY + 14}" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="${theme.mutedText}">No language data available</text>`,
-      height: 32
-    }
-  }
-
-  // Excluded languages are dropped entirely and percentages are computed over the rest,
-  // so they do not inflate the 'Other' bucket
-  const includedLanguages = Object.entries(languages).filter(([name]) =>
-    name !== 'Dockerfile' &&
-    name.toLowerCase() !== 'php'
-  );
-  const includedTotal = includedLanguages.reduce((sum, [, value]) => sum + value, 0)
-
-  const entries = includedTotal
-    ? includedLanguages.map(([name, value]) => ({
-        name,
-        percent: (value / includedTotal) * 100
-      }))
-    : [];
-
-  const mainLangs = entries.filter(lang => lang.percent >= 1);
-  const otherPercent = entries
-    .filter(lang => lang.percent < 1)
-    .reduce((sum, lang) => sum + lang.percent, 0);
-  if (otherPercent > 0) {
-    mainLangs.push({ name: 'Other', percent: otherPercent });
-  }
-  const sorted = mainLangs.sort((a, b) => {
-    if (a.name === 'Other') return 1;
-    if (b.name === 'Other') return -1;
-    return b.percent - a.percent;
-  });
-
-  if (!sorted.length) {
-    return {
-      svg: `<text x="${offsetX}" y="${offsetY + 14}" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="${theme.mutedText}">No language data available</text>`,
-      height: 32
-    }
-  }
-
-  const rowHeight = 38
-  const barHeight = 30
-  const startX = offsetX + 10
-  const startY = offsetY + 8
-  // 'Other' is pinned last but can still be the largest entry, so scale by the true maximum
-  const maxPercent = Math.max(...sorted.map((lang) => lang.percent)) || 1
-  const maxBarWidth = Math.min(maxWidth - 120, 600)
-  const minBarWidth = Math.max(220, Math.min(maxBarWidth - 80, 280))
-
-  let svg = ''
-
-  sorted.forEach((lang, index) => {
-    const y = startY + index * rowHeight
-    const color = githubLanguageColors[lang.name] || '#30363d'
-    const ratio = lang.percent / maxPercent
-    const barWidth = minBarWidth + (maxBarWidth - minBarWidth) * ratio
-    const x1 = startX
-    const x2 = startX + barWidth
-    const topY = y
-    const bottomY = y + barHeight
-    const midY = y + barHeight / 2
-    const cornerRadius = 4
-
-    const pathD = `
-      M ${x1},${topY + cornerRadius}
-      Q ${x1},${topY} ${x1 + cornerRadius},${topY}
-      L ${x2 - cornerRadius},${topY}
-      Q ${x2},${topY} ${x2},${topY + cornerRadius}
-      L ${x2},${bottomY - cornerRadius}
-      Q ${x2},${bottomY} ${x2 - cornerRadius},${bottomY}
-      L ${x1 + cornerRadius},${bottomY}
-      Q ${x1},${bottomY} ${x1},${bottomY - cornerRadius}
-      Z
-    `;
-    const gradId = `langGrad${index}`;
-
-    svg += `
-      <defs>
-        <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="${pathD}" fill="${color}" />
-      <path d="${pathD}" fill="url(#${gradId})" />
-      <text x="${startX + 16}" y="${y + 21}" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        ${lang.name.toUpperCase()}
-      </text>
-      <text x="${x2 + 14}" y="${y + 21}" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="${theme.text}" font-weight="500">
-        ${lang.percent.toFixed(1)}%
-      </text>
-    `;
-  })
-  
-  return {
-    svg,
-    height: sorted.length * rowHeight + 12
-  }
+// Picks a round tick step so the Y axis has at most ~5 labels
+function getNiceScale(maxValue) {
+  const steps = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500]
+  const step = steps.find((s) => maxValue / s <= 5) || Math.ceil(maxValue / 5)
+  return { step, max: Math.max(step, Math.ceil(maxValue / step) * step) }
 }
 
-function renderStatsSvg(weeks, languageTotals, theme) {
-  const padding = 30
+function getSummary(days) {
+  const total = days.reduce((sum, d) => sum + d.count, 0)
+  const activeDays = days.filter((d) => d.count > 0).length
+  const best = days.reduce((top, d) => (d.count > top.count ? d : top), days[0])
+
+  // Today may have no commits yet, so the streak may end yesterday
+  let streak = 0
+  let i = days.length - 1
+  if (days[i]?.count === 0) i -= 1
+  for (; i >= 0 && days[i].count > 0; i -= 1) streak += 1
+
+  return { total, activeDays, best, streak }
+}
+
+function renderStatsSvg(days, theme) {
   const cardWidth = 900
-  const graphHeight = 280
+  const cardHeight = 380
+  const plot = { left: 70, right: cardWidth - 40, top: 110, bottom: cardHeight - 60 }
+  const plotWidth = plot.right - plot.left
+  const plotHeight = plot.bottom - plot.top
 
-  const graph = generateContributionGraph(weeks, padding, 80, cardWidth - padding * 2, graphHeight, theme)
-  const languages = generateLanguages(
-    languageTotals,
-    padding,
-    80 + graph.height + 50,
-    cardWidth - padding * 2,
-    theme
-  )
+  const summary = getSummary(days)
+  const scale = getNiceScale(Math.max(...days.map((d) => d.count), 1))
+  const stepX = plotWidth / Math.max(days.length - 1, 1)
+  const xAt = (i) => plot.left + i * stepX
+  const yAt = (count) => plot.bottom - (count / scale.max) * plotHeight
 
-  const totalHeight =
-    80 + graph.height + 50 + languages.height + 40
+  let grid = ''
+  for (let value = 0; value <= scale.max; value += scale.step) {
+    const y = yAt(value)
+    grid += `<line x1="${plot.left}" y1="${y}" x2="${plot.right}" y2="${y}" stroke="${theme.grid}" stroke-width="1" ${value === 0 ? '' : 'stroke-dasharray="3 4"'} />`
+    grid += `<text x="${plot.left - 12}" y="${y + 4}" text-anchor="end" font-family="${FONT}" font-size="11" fill="${theme.mutedText}">${value}</text>`
+  }
+
+  // Weekly date labels, anchored to the most recent day
+  let xLabels = ''
+  for (let i = days.length - 1; i >= 0; i -= 7) {
+    xLabels += `<text x="${xAt(i)}" y="${plot.bottom + 22}" text-anchor="middle" font-family="${FONT}" font-size="11" fill="${theme.mutedText}">${formatDay(days[i].date)}</text>`
+  }
+
+  const linePoints = days.map((d, i) => `${xAt(i)},${yAt(d.count)}`).join(' ')
+  const areaPoints = `${plot.left},${plot.bottom} ${linePoints} ${xAt(days.length - 1)},${plot.bottom}`
+
+  const dots = days
+    .map((d, i) => d.count > 0
+      ? `<circle cx="${xAt(i)}" cy="${yAt(d.count)}" r="3.5" fill="${theme.accent}" stroke="${theme.background}" stroke-width="2"><title>${formatDay(d.date)}: ${d.count}</title></circle>`
+      : '')
+    .join('')
+
+  const stats = [
+    { label: 'Commits', value: summary.total },
+    { label: 'Active days', value: `${summary.activeDays}/${days.length}` },
+    { label: 'Best day', value: summary.best.count ? `${summary.best.count} · ${formatDay(summary.best.date)}` : '—' },
+    { label: 'Current streak', value: `${summary.streak} ${summary.streak === 1 ? 'day' : 'days'}` }
+  ]
+  const statWidth = 150
+  const statsSvg = stats
+    .map((stat, i) => {
+      const x = cardWidth - 30 - (stats.length - i) * statWidth
+      return `
+        <text x="${x}" y="48" font-family="${FONT}" font-size="18" font-weight="600" fill="${theme.text}">${stat.value}</text>
+        <text x="${x}" y="68" font-family="${FONT}" font-size="12" fill="${theme.mutedText}">${stat.label}</text>`
+    })
+    .join('')
 
   return `
-    <svg xmlns="http://www.w3.org/2000/svg"
-         width="${cardWidth}"
-         height="${totalHeight}"
-         viewBox="0 0 ${cardWidth} ${totalHeight}">
-       
+    <svg xmlns="http://www.w3.org/2000/svg" width="${cardWidth}" height="${cardHeight}" viewBox="0 0 ${cardWidth} ${cardHeight}" role="img" aria-labelledby="title">
+      <title id="title">${username}'s commits over the last ${days.length} days: ${summary.total} commits on ${summary.activeDays} days</title>
       <defs>
         <linearGradient id="areaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" style="stop-color:#39d353;stop-opacity:0.6" />
-          <stop offset="100%" style="stop-color:#39d353;stop-opacity:0.05" />
+          <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0.35" />
+          <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0" />
         </linearGradient>
-        <filter id="textSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
-          <feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#000000" flood-opacity="0.6" />
-        </filter>
       </defs>
-      
-      <rect width="100%" height="100%" fill="${theme.background}" />
-      <rect x="10" y="10" width="${cardWidth - 20}" height="${totalHeight - 20}"
-            rx="12" fill="${theme.background}" stroke="${theme.border}" />
 
-      <text x="${padding}" y="45"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="22"
-            fill="${theme.text}">
-        ${username}'s Contribution Graph
-      </text>
+      <rect x="0.5" y="0.5" width="${cardWidth - 1}" height="${cardHeight - 1}" rx="12" fill="${theme.background}" stroke="${theme.border}" />
 
-      <text x="${padding}" y="70"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="14"
-            fill="${theme.text}">
-        Last 35 Days Activity
-      </text>
+      <text x="30" y="48" font-family="${FONT}" font-size="20" font-weight="600" fill="${theme.text}">Contributions</text>
+      <text x="30" y="68" font-family="${FONT}" font-size="12" fill="${theme.mutedText}">Last ${days.length} days · commits in my own repositories</text>
+      ${statsSvg}
 
-      ${graph.svg}
-
-      <text x="${padding}" y="${80 + graph.height + 25}"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="14"
-            fill="${theme.text}">
-        Language Stack
-      </text>
-
-      ${languages.svg}
+      ${grid}
+      <polygon points="${areaPoints}" fill="url(#areaGradient)" />
+      <polyline points="${linePoints}" fill="none" stroke="${theme.accent}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      ${dots}
+      ${xLabels}
     </svg>
   `
 }
 
 async function main() {
-  const repos = await getRepos();
-  const weeks = await getContributions(repos);
+  const repos = await getRepos()
+  const days = await getContributions(repos)
 
-  let languageTotals = {}
-
-  // Limit the number of analyzed repositories (e.g., 50)
-  const limitedRepos = repos.slice(0, 50)
-
-  for (const repo of limitedRepos) {
-    const langs = await getLanguages(repo.languages_url)
-    for (const [name, value] of Object.entries(langs)) {
-      languageTotals[name] = (languageTotals[name] || 0) + value
-    }
-  }
-
-  await fs.writeFile('docs/stats.svg', renderStatsSvg(weeks, languageTotals, themes.dark))
-  await fs.writeFile('docs/stats-light.svg', renderStatsSvg(weeks, languageTotals, themes.light))
+  await fs.writeFile('docs/stats.svg', renderStatsSvg(days, themes.dark))
+  await fs.writeFile('docs/stats-light.svg', renderStatsSvg(days, themes.light))
 
   const readme = await fs.readFile('README.md', 'utf-8')
 
@@ -508,7 +260,7 @@ async function main() {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/stats.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/stats-light.svg">
-  <img alt="GitHub Stats" src="docs/stats.svg">
+  <img alt="GitHub contributions" src="docs/stats.svg">
 </picture>
 <!-- stats end -->`
   )
