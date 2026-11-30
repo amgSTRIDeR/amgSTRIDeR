@@ -11,7 +11,7 @@ const headers = {
   Accept: 'application/vnd.github+json'
 }
 
-const TOTAL_DAYS = 35
+const TOTAL_DAYS = 90
 
 const themes = {
   dark: {
@@ -210,7 +210,8 @@ function renderStatsSvg(days, theme) {
     { label: 'Best day', value: summary.best.count ? `${summary.best.count} · ${formatDay(summary.best.date)}` : '—' },
     { label: 'Current streak', value: `${summary.streak} ${summary.streak === 1 ? 'day' : 'days'}` }
   ]
-  const statWidth = 150
+  // Narrow enough that the first stat starts to the right of the subtitle
+  const statWidth = 130
   const statsSvg = stats
     .map((stat, i) => {
       const x = cardWidth - 30 - (stats.length - i) * statWidth
