@@ -11,6 +11,8 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 [LinkedIn](https://www.linkedin.com/in/aleksei-ovchinnikov/) ·
 [Email](mailto:alex.ovchinnikov.dev@gmail.com)
 
+🗣️ **English C1** (IELTS 2023) · Russian (native) · Spanish (A2)
+
 ---
 
 ## 🏆 Selected impact — EPAM Systems, 2023–2026
@@ -198,11 +200,3 @@ RS School projects (2022–2023). My commercial work is under NDA and not public
 <!-- leetcode end -->
 
 ![LeetCode Badges](docs/thumbnails/leetcode.svg)
-
----
-
-## 🌐 Languages
-
-![English: C1 (IELTS 2023)](https://img.shields.io/badge/English-C1%20%28IELTS%202023%29-2F81F7?style=for-the-badge)
-![Russian: Native](https://img.shields.io/badge/Russian-Native-2F81F7?style=for-the-badge)
-![Spanish: A2](https://img.shields.io/badge/Spanish-A2-2F81F7?style=for-the-badge)
