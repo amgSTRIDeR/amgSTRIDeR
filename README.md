@@ -44,7 +44,6 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ### Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -93,7 +92,6 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-555555?style=for-the-badge)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-555555?style=for-the-badge)
-![Tool Use](https://img.shields.io/badge/Tool%20Use-555555?style=for-the-badge)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ---
@@ -171,7 +169,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
          <a href="https://github.com/amgSTRIDeR/ovchinnikova.art"><strong>OvchinnikovaArt</strong></a> · <a href="https://amgstrider.github.io/ovchinnikova.art/">Live demo</a><br/><span style="display:block;height:6px;line-height:6px"></span>
          <img src="docs/thumbnails/ovchinnikova-art.gif" alt="Ovchinnikova art preview" width="100%"/><br/>
          Personal project: an Angular-based online art gallery with responsive layouts, artwork details, and stories behind the paintings.<br/><span style="display:block;height:6px;line-height:6px"></span>
-         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&amp;logo=reactivex&amp;logoColor=white" alt="RxJS"/> <img src="https://img.shields.io/badge/Express-000000?style=flat&amp;logo=express&amp;logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/></sub>
+         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&amp;logo=reactivex&amp;logoColor=white" alt="RxJS"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/></sub>
       </td>
    </tr>
 </table>
