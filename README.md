@@ -1,4 +1,4 @@
-# Hi, I'm Aleksei 👋
+# <img src="docs/icons/profile.svg" width="32" height="32" alt="" /> Hi, I'm Aleksei
 
 **Software Engineer · Angular & TypeScript · AI & Agentic Development**
 
@@ -7,20 +7,20 @@ In web development since 2022: freelance first, then **EPAM Systems** (2023–20
 shipping enterprise software for **SAP.com**;
 now focused on LLM applications with the **Claude API** and **Model Context Protocol (MCP)**.
 
-📍 [Montevideo], Uruguay (UTC-3) · 🌎 Open to remote roles ·
+<img src="docs/icons/location.svg" width="18" height="18" alt="" /> [Montevideo], Uruguay (UTC-3) · <img src="docs/icons/remote.svg" width="18" height="18" alt="" /> Open to remote roles ·
 [LinkedIn](https://www.linkedin.com/in/aleksei-ovchinnikov/) ·
 [Email](mailto:alex.ovchinnikov.dev@gmail.com)
 
-🗣️ **English C1** (IELTS 2023) · Russian (native) · Spanish (A2)
+<img src="docs/icons/languages.svg" width="18" height="18" alt="" /> **English C1** (IELTS 2023) · Russian (native) · Spanish (A2)
 
 ---
 
-## 🏆 Selected impact — EPAM Systems, 2023–2026
+## <img src="docs/icons/impact.svg" width="24" height="24" alt="" /> Selected impact — EPAM Systems, 2023–2026
 
-- ⚡ Cut initial bundle size by **up to 40%** and Total Blocking Time by **52%** (Angular `@defer`, lazy loading, dependency pruning)
-- 🔎 Architected reusable, embeddable search components with **Coveo** and **OpenSearch**
-- 🔐 Migrated legacy auth to **Microsoft Entra ID** + Microsoft Graph API
-- 🧩 Modernized enterprise Angular apps with **Signals** and **zoneless** change detection
+- <img src="docs/icons/performance.svg" width="18" height="18" alt="" /> Cut initial bundle size by **up to 40%** and Total Blocking Time by **52%** (Angular `@defer`, lazy loading, dependency pruning)
+- <img src="docs/icons/search.svg" width="18" height="18" alt="" /> Architected reusable, embeddable search components with **Coveo** and **OpenSearch**
+- <img src="docs/icons/security.svg" width="18" height="18" alt="" /> Migrated legacy auth to **Microsoft Entra ID** + Microsoft Graph API
+- <img src="docs/icons/architecture.svg" width="18" height="18" alt="" /> Modernized enterprise Angular apps with **Signals** and **zoneless** change detection
 
 ---
 
@@ -90,7 +90,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 📜 Certifications
+## <img src="docs/icons/certifications.svg" width="24" height="24" alt="" /> Certifications
 
 - [Claude Certified Architect – Foundations](https://verify.skilljar.com/c/2s955qp6frwv) — Anthropic
 - [AWS Certified Developer – Associate](https://www.credly.com/badges/2f2512b5-3c4a-458c-b4ed-55fff5ae60c1/linked_in_profile)
@@ -99,7 +99,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 📚 Training
+## <img src="docs/icons/training.svg" width="24" height="24" alt="" /> Training
 
 - Anthropic: Building with the Claude API · MCP (Intro & Advanced) · Agent Skills · Claude Code in Action
 - RS School: [JavaScript/Front-end](https://app.rs.school/certificate/wnsqzdna) · [Angular](https://app.rs.school/certificate/3jeezxre) · [Node.js](https://app.rs.school/certificate/3z53ui4z) · [AWS Cloud Developer](https://app.rs.school/certificate/wwxm5alu)
@@ -236,7 +236,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 💡 Coding Challenges
+## <img src="docs/icons/coding-challenges.svg" width="24" height="24" alt="" /> Coding Challenges
 
 [![CodeWars](https://www.codewars.com/users/amgstrider/badges/large)](https://www.codewars.com/users/amgstrider)
 
