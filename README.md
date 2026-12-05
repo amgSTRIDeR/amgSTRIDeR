@@ -136,6 +136,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
       </td>
       <td width="50%" valign="top">
          <a href="https://github.com/amgSTRIDeR/rsschool-nuggens"><strong>Nuggens</strong></a><br/>
+         <img src="docs/thumbnails/nuggens.gif" alt="Nuggens preview" width="100%"/><br/>
          <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
          Educational nutrition-tracking app created for the RS School Landing Page task. Browse and search products and track daily nutrition.<br/>
          <sub><strong>Technologies:</strong> <code>HTML</code> <code>JavaScript</code> <code>SCSS</code> <code>Handlebars</code> <code>Vite</code> <code>Sass</code> <code>ESLint</code> <code>Prettier</code></sub>
@@ -144,14 +145,14 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
    <tr>
       <td width="50%" valign="top">
          <a href="https://github.com/amgSTRIDeR/country-search"><strong>Country Search</strong></a><br/>
-         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <img src="docs/thumbnails/country-search.gif" alt="Country Search preview" width="100%"/><br/>
          <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
          Country search in a retro terminal interface with debounced requests, cancellation, search history, cached results, and detailed country dossiers.<br/>
          <sub><strong>Technologies:</strong> <code>TypeScript</code> <code>JavaScript</code> <code>SCSS</code> <code>HTML</code> <code>Webpack</code> <code>Vitest</code> <code>ESLint</code> <code>Prettier</code></sub>
       </td>
       <td width="50%" valign="top">
          <a href="https://github.com/amgSTRIDeR/bulls-and-cows"><strong>Bulls and Cows</strong></a><br/>
-         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <img src="docs/thumbnails/bulls-and-cows.gif" alt="Bulls and cows preview" width="100%"/><br/>
          <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
          A configurable number-guessing game with multiple numeral systems, secret-length settings, guess history, timing, and local records.<br/>
          <sub><strong>Technologies:</strong> <code>TypeScript</code> <code>JavaScript</code> <code>SCSS</code> <code>HTML</code> <code>Webpack</code> <code>Vitest</code> <code>ESLint</code> <code>Prettier</code></sub>
@@ -160,23 +161,21 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
    <tr>
       <td width="50%" valign="top">
          <a href="https://github.com/amgSTRIDeR/memory-game"><strong>Memory Gallery</strong></a><br/>
-         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <img src="docs/thumbnails/memory-game.gif" alt="Memory game preview" width="100%"/><br/>
          <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
          A memory matching game featuring artwork by Olga Ovchinnikova, with move tracking, instant restarts, and a local top-10 leaderboard.<br/>
          <sub><strong>Technologies:</strong> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>localStorage</code></sub>
       </td>
       <td width="50%" valign="top">
          <a href="https://github.com/amgSTRIDeR/ovchinnikova.art"><strong>OvchinnikovaArt</strong></a><br/>
-         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <img src="docs/thumbnails/ovchinnikova-art.gif" alt="Ovchinnikova art preview" width="100%"/><br/>
          Personal project: an Angular-based online art gallery with responsive layouts, artwork details, and stories behind the paintings.<br/>
          <sub><strong>Technologies:</strong> <code>Angular</code> <code>TypeScript</code> <code>SCSS</code> <code>HTML</code> <code>RxJS</code> <code>Express</code> <code>Vitest</code></sub>
       </td>
    </tr>
 </table>
 
-## 🚀 Educational Projects
-
-RS School projects (2022–2023)
+## 🚀 RS School projects (2022–2023)
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
