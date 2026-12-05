@@ -129,7 +129,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
          <strong>Steam Doma</strong><br/>
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Frontend">Frontend</a> ·
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Backend">Backend</a><br/>
-         <img src="docs/thumbnails/stemdoma.gif" alt="Steam Doma preview" width="100%"/><br/>
+         <img src="docs/thumbnails/steamdoma.gif" alt="Steam Doma preview" width="100%"/><br/>
          <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
          Team educational gaming marketplace with a searchable catalog, filters, sorting, pagination, and a shopping cart. CI/CD pipelines are configured, and the application is deployed on Azure: <a href="https://steamdoma.store">steamdoma.store</a>.<br/>
          <sub><strong>Technologies:</strong> <code>React</code> <code>TypeScript</code> <code>GraphQL</code> <code>Apollo Client</code> <code>RxJS</code> <code>SCSS</code> <code>Vite</code> <code>Vitest</code> <code>Python</code> <code>FastAPI</code> <code>MongoDB</code> <code>Docker</code> <code>Azure</code></sub>
