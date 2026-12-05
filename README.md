@@ -120,9 +120,63 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
+## 🚀 Selected Projects — 2026
+
+<!--suppress HtmlDeprecatedAttribute -->
+<table>
+   <tr>
+      <td width="50%" valign="top">
+         <strong>Steam Doma</strong><br/>
+         <a href="https://github.com/amgSTRIDeR/Steam-Doma-Frontend">Frontend</a> ·
+         <a href="https://github.com/amgSTRIDeR/Steam-Doma-Backend">Backend</a><br/>
+         <img src="docs/thumbnails/stemdoma.gif" alt="Steam Doma preview" width="100%"/><br/>
+         <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
+         Team educational gaming marketplace with a searchable catalog, filters, sorting, pagination, and a shopping cart. CI/CD pipelines are configured, and the application is deployed on Azure: <a href="https://steamdoma.store">steamdoma.store</a>.<br/>
+         <sub><strong>Technologies:</strong> <code>React</code> <code>TypeScript</code> <code>GraphQL</code> <code>Apollo Client</code> <code>RxJS</code> <code>SCSS</code> <code>Vite</code> <code>Vitest</code> <code>Python</code> <code>FastAPI</code> <code>MongoDB</code> <code>Docker</code> <code>Azure</code></sub>
+      </td>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/rsschool-nuggens"><strong>Nuggens</strong></a><br/>
+         <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
+         Educational nutrition-tracking app created for the RS School Landing Page task. Browse and search products and track daily nutrition.<br/>
+         <sub><strong>Technologies:</strong> <code>HTML</code> <code>JavaScript</code> <code>SCSS</code> <code>Handlebars</code> <code>Vite</code> <code>Sass</code> <code>ESLint</code> <code>Prettier</code></sub>
+      </td>
+   </tr>
+   <tr>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/country-search"><strong>Country Search</strong></a><br/>
+         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
+         Country search in a retro terminal interface with debounced requests, cancellation, search history, cached results, and detailed country dossiers.<br/>
+         <sub><strong>Technologies:</strong> <code>TypeScript</code> <code>JavaScript</code> <code>SCSS</code> <code>HTML</code> <code>Webpack</code> <code>Vitest</code> <code>ESLint</code> <code>Prettier</code></sub>
+      </td>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/bulls-and-cows"><strong>Bulls and Cows</strong></a><br/>
+         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
+         A configurable number-guessing game with multiple numeral systems, secret-length settings, guess history, timing, and local records.<br/>
+         <sub><strong>Technologies:</strong> <code>TypeScript</code> <code>JavaScript</code> <code>SCSS</code> <code>HTML</code> <code>Webpack</code> <code>Vitest</code> <code>ESLint</code> <code>Prettier</code></sub>
+      </td>
+   </tr>
+   <tr>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/memory-game"><strong>Memory Gallery</strong></a><br/>
+         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         <a href="https://rs.school/"><img src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a>
+         A memory matching game featuring artwork by Olga Ovchinnikova, with move tracking, instant restarts, and a local top-10 leaderboard.<br/>
+         <sub><strong>Technologies:</strong> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>localStorage</code></sub>
+      </td>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/ovchinnikova.art"><strong>OvchinnikovaArt</strong></a><br/>
+         <img src="docs/thumbnails/.svg" alt="Angular YouTube Client preview" width="100%"/><br/>
+         Personal project: an Angular-based online art gallery with responsive layouts, artwork details, and stories behind the paintings.<br/>
+         <sub><strong>Technologies:</strong> <code>Angular</code> <code>TypeScript</code> <code>SCSS</code> <code>HTML</code> <code>RxJS</code> <code>Express</code> <code>Vitest</code></sub>
+      </td>
+   </tr>
+</table>
+
 ## 🚀 Educational Projects
 
-RS School projects (2022–2023). My commercial work is under NDA and not publicly available.
+RS School projects (2022–2023)
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
