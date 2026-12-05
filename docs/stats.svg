@@ -1,271 +1,31 @@
 
-    <svg xmlns="http://www.w3.org/2000/svg"
-         width="900"
-         height="690"
-         viewBox="0 0 900 690">
-       
+    <svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="title">
+      <title id="title">amgSTRIDeR's commits over the last 90 days: 604 commits on 57 days</title>
       <defs>
         <linearGradient id="areaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" style="stop-color:#39d353;stop-opacity:0.6" />
-          <stop offset="100%" style="stop-color:#39d353;stop-opacity:0.05" />
+          <stop offset="0%" stop-color="#39d353" stop-opacity="0.35" />
+          <stop offset="100%" stop-color="#39d353" stop-opacity="0" />
         </linearGradient>
-        <filter id="textSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
-          <feDropShadow dx="0" dy="1.2" stdDeviation="1.1" flood-color="#000000" flood-opacity="0.6" />
-        </filter>
       </defs>
+
+      <rect x="0.5" y="0.5" width="899" height="379" rx="12" fill="#0d1117" stroke="#30363d" />
+
+      <text x="30" y="48" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#c9d1d9">Contributions</text>
+      <text x="30" y="68" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8b949e">Last 90 days · commits in my own repositories</text>
       
-      <rect width="100%" height="100%" fill="#0d1117" />
-      <rect x="10" y="10" width="880" height="670"
-            rx="12" fill="#0d1117" stroke="#30363d" />
+        <text x="350" y="48" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#c9d1d9">604</text>
+        <text x="350" y="68" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8b949e">Commits</text>
+        <text x="480" y="48" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#c9d1d9">57/90</text>
+        <text x="480" y="68" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8b949e">Active days</text>
+        <text x="610" y="48" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#c9d1d9">48 · Nov 28</text>
+        <text x="610" y="68" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8b949e">Best day</text>
+        <text x="740" y="48" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="600" fill="#c9d1d9">13 days</text>
+        <text x="740" y="68" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8b949e">Current streak</text>
 
-      <text x="30" y="45"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="22"
-            fill="#c9d1d9">
-        amgSTRIDeR's Contribution Graph
-      </text>
-
-      <text x="30" y="70"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="14"
-            fill="#c9d1d9">
-        Last 35 Days Activity
-      </text>
-
-      
-    <line x1="80" y1="330" x2="820" y2="330" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="314.2857142857143" x2="820" y2="314.2857142857143" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="298.57142857142856" x2="820" y2="298.57142857142856" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="282.8571428571429" x2="820" y2="282.8571428571429" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="267.14285714285717" x2="820" y2="267.14285714285717" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="251.42857142857144" x2="820" y2="251.42857142857144" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="235.71428571428572" x2="820" y2="235.71428571428572" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="220" x2="820" y2="220" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="204.28571428571428" x2="820" y2="204.28571428571428" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="188.57142857142856" x2="820" y2="188.57142857142856" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="172.85714285714286" x2="820" y2="172.85714285714286" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="157.14285714285714" x2="820" y2="157.14285714285714" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="141.42857142857144" x2="820" y2="141.42857142857144" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="125.7142857142857" x2="820" y2="125.7142857142857" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="110" x2="820" y2="110" stroke="#30363d" stroke-width="1" opacity="0.3" /><line x1="80" y1="110" x2="80" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="188.8235294117647" y1="110" x2="188.8235294117647" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="297.6470588235294" y1="110" x2="297.6470588235294" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="406.47058823529414" y1="110" x2="406.47058823529414" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="515.2941176470588" y1="110" x2="515.2941176470588" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="624.1176470588235" y1="110" x2="624.1176470588235" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" /><line x1="732.9411764705883" y1="110" x2="732.9411764705883" y2="330" stroke="#30363d" stroke-width="1" opacity="0.2" />
-    <polyline points="80,330 80,220 101.76470588235294,330 123.52941176470588,330 145.29411764705884,330 167.05882352941177,330 188.8235294117647,314.2857142857143 210.58823529411765,330 232.3529411764706,330 254.11764705882354,330 275.88235294117646,314.2857142857143 297.6470588235294,235.71428571428572 319.4117647058824,298.57142857142856 341.1764705882353,267.14285714285717 362.94117647058823,251.42857142857144 384.7058823529412,330 406.47058823529414,330 428.2352941176471,330 450,330 471.7647058823529,166.57142857142856 493.5294117647059,298.57142857142856 515.2941176470588,330 537.0588235294117,330 558.8235294117648,220 580.5882352941177,172.85714285714286 602.3529411764706,220 624.1176470588235,235.71428571428572 645.8823529411765,138.2857142857143 667.6470588235294,298.57142857142856 689.4117647058824,166.57142857142856 711.1764705882354,330 732.9411764705883,330 754.7058823529412,154.00000000000003 776.4705882352941,147.71428571428572 798.2352941176471,136.7142857142857 820,330 820,330" fill="url(#areaGradient)" opacity="0.4" />
-    <polyline points="80,220 101.76470588235294,330 123.52941176470588,330 145.29411764705884,330 167.05882352941177,330 188.8235294117647,314.2857142857143 210.58823529411765,330 232.3529411764706,330 254.11764705882354,330 275.88235294117646,314.2857142857143 297.6470588235294,235.71428571428572 319.4117647058824,298.57142857142856 341.1764705882353,267.14285714285717 362.94117647058823,251.42857142857144 384.7058823529412,330 406.47058823529414,330 428.2352941176471,330 450,330 471.7647058823529,166.57142857142856 493.5294117647059,298.57142857142856 515.2941176470588,330 537.0588235294117,330 558.8235294117648,220 580.5882352941177,172.85714285714286 602.3529411764706,220 624.1176470588235,235.71428571428572 645.8823529411765,138.2857142857143 667.6470588235294,298.57142857142856 689.4117647058824,166.57142857142856 711.1764705882354,330 732.9411764705883,330 754.7058823529412,154.00000000000003 776.4705882352941,147.71428571428572 798.2352941176471,136.7142857142857 820,330 " fill="none" stroke="#39d353" stroke-width="2.5" stroke-linejoin="round" />
-    <circle cx="80" cy="220" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="101.76470588235294" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="123.52941176470588" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="145.29411764705884" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="167.05882352941177" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="188.8235294117647" cy="314.2857142857143" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="210.58823529411765" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="232.3529411764706" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="254.11764705882354" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="275.88235294117646" cy="314.2857142857143" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="297.6470588235294" cy="235.71428571428572" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="319.4117647058824" cy="298.57142857142856" r="3.5" fill="#28a745" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="341.1764705882353" cy="267.14285714285717" r="3.5" fill="#b392f0" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="362.94117647058823" cy="251.42857142857144" r="3.5" fill="#ff7b72" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="384.7058823529412" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="406.47058823529414" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="428.2352941176471" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="450" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="471.7647058823529" cy="166.57142857142856" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="493.5294117647059" cy="298.57142857142856" r="3.5" fill="#28a745" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="515.2941176470588" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="537.0588235294117" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="558.8235294117648" cy="220" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="580.5882352941177" cy="172.85714285714286" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="602.3529411764706" cy="220" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="624.1176470588235" cy="235.71428571428572" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="645.8823529411765" cy="138.2857142857143" r="3.5" fill="#00bfff" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="667.6470588235294" cy="298.57142857142856" r="3.5" fill="#28a745" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="689.4117647058824" cy="166.57142857142856" r="3.5" fill="#ffb347" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="711.1764705882354" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="732.9411764705883" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" /><circle cx="754.7058823529412" cy="154.00000000000003" r="3.5" fill="#ff69b4" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="776.4705882352941" cy="147.71428571428572" r="3.5" fill="#ff69b4" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="798.2352941176471" cy="136.7142857142857" r="3.5" fill="#00bfff" stroke="#0d1117" stroke-width="2" opacity="1" /><circle cx="820" cy="330" r="2.5" fill="#30363d" stroke="none" stroke-width="0" opacity="0.5" />
-    <text x="70" y="334" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">0</text><text x="70" y="318.2857142857143" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">1</text><text x="70" y="302.57142857142856" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">2</text><text x="70" y="286.8571428571429" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">3</text><text x="70" y="271.14285714285717" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">4</text><text x="70" y="255.42857142857144" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">5</text><text x="70" y="239.71428571428572" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">6</text><text x="70" y="224" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">7</text><text x="70" y="208.28571428571428" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">8</text><text x="70" y="192.57142857142856" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">9</text><text x="70" y="176.85714285714286" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">10</text><text x="70" y="161.14285714285714" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">11–15</text><text x="70" y="145.42857142857144" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">16–20</text><text x="70" y="129.7142857142857" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">21–30</text><text x="70" y="114" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">30</text>
-    <text x="80" y="350" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">35</text><text x="450" y="350" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">17</text><text x="820" y="350" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#c9d1d9">1</text>
-    <text x="450" y="375" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#c9d1d9">Days</text>
-    <text x="45" y="220" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#c9d1d9" transform="rotate(-90 45 220)">Contributions</text>
-  
-
-      <text x="30" y="385"
-            font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="14"
-            fill="#c9d1d9">
-        Language Stack
-      </text>
-
-      
-      <defs>
-        <linearGradient id="langGrad0" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,422
-      Q 40,418 44,418
-      L 636,418
-      Q 640,418 640,422
-      L 640,444
-      Q 640,448 636,448
-      L 44,448
-      Q 40,448 40,444
-      Z
-    " fill="#FFE844" />
-      <path d="
-      M 40,422
-      Q 40,418 44,418
-      L 636,418
-      Q 640,418 640,422
-      L 640,444
-      Q 640,448 636,448
-      L 44,448
-      Q 40,448 40,444
-      Z
-    " fill="url(#langGrad0)" />
-      <text x="56" y="439" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        JAVASCRIPT
-      </text>
-      <text x="654" y="439" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        26.5%
-      </text>
-    
-      <defs>
-        <linearGradient id="langGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,460
-      Q 40,456 44,456
-      L 516.789938121307,456
-      Q 520.789938121307,456 520.789938121307,460
-      L 520.789938121307,482
-      Q 520.789938121307,486 516.789938121307,486
-      L 44,486
-      Q 40,486 40,482
-      Z
-    " fill="#FF5B5B" />
-      <path d="
-      M 40,460
-      Q 40,456 44,456
-      L 516.789938121307,456
-      Q 520.789938121307,456 520.789938121307,460
-      L 520.789938121307,482
-      Q 520.789938121307,486 516.789938121307,486
-      L 44,486
-      Q 40,486 40,482
-      Z
-    " fill="url(#langGrad1)" />
-      <text x="56" y="477" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        HTML
-      </text>
-      <text x="534.789938121307" y="477" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        16.6%
-      </text>
-    
-      <defs>
-        <linearGradient id="langGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,498
-      Q 40,494 44,494
-      L 412.2406910562801,494
-      Q 416.2406910562801,494 416.2406910562801,498
-      L 416.2406910562801,520
-      Q 416.2406910562801,524 412.2406910562801,524
-      L 44,524
-      Q 40,524 40,520
-      Z
-    " fill="#4FD47F" />
-      <path d="
-      M 40,498
-      Q 40,494 44,494
-      L 412.2406910562801,494
-      Q 416.2406910562801,494 416.2406910562801,498
-      L 416.2406910562801,520
-      Q 416.2406910562801,524 412.2406910562801,524
-      L 44,524
-      Q 40,524 40,520
-      Z
-    " fill="url(#langGrad2)" />
-      <text x="56" y="515" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        CSS
-      </text>
-      <text x="430.2406910562801" y="515" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        8.0%
-      </text>
-    
-      <defs>
-        <linearGradient id="langGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,536
-      Q 40,532 44,532
-      L 382.1557978319195,532
-      Q 386.1557978319195,532 386.1557978319195,536
-      L 386.1557978319195,558
-      Q 386.1557978319195,562 382.1557978319195,562
-      L 44,562
-      Q 40,562 40,558
-      Z
-    " fill="#30363d" />
-      <path d="
-      M 40,536
-      Q 40,532 44,532
-      L 382.1557978319195,532
-      Q 386.1557978319195,532 386.1557978319195,536
-      L 386.1557978319195,558
-      Q 386.1557978319195,562 382.1557978319195,562
-      L 44,562
-      Q 40,562 40,558
-      Z
-    " fill="url(#langGrad3)" />
-      <text x="56" y="553" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        JUPYTER NOTEBOOK
-      </text>
-      <text x="400.1557978319195" y="553" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        5.5%
-      </text>
-    
-      <defs>
-        <linearGradient id="langGrad4" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,574
-      Q 40,570 44,570
-      L 365.23397589987746,570
-      Q 369.23397589987746,570 369.23397589987746,574
-      L 369.23397589987746,596
-      Q 369.23397589987746,600 365.23397589987746,600
-      L 44,600
-      Q 40,600 40,596
-      Z
-    " fill="#30363d" />
-      <path d="
-      M 40,574
-      Q 40,570 44,570
-      L 365.23397589987746,570
-      Q 369.23397589987746,570 369.23397589987746,574
-      L 369.23397589987746,596
-      Q 369.23397589987746,600 365.23397589987746,600
-      L 44,600
-      Q 40,600 40,596
-      Z
-    " fill="url(#langGrad4)" />
-      <text x="56" y="591" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        C#
-      </text>
-      <text x="383.23397589987746" y="591" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        4.1%
-      </text>
-    
-      <defs>
-        <linearGradient id="langGrad5" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0" />
-          <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
-          <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
-        </linearGradient>
-      </defs>
-      <path d="
-      M 40,612
-      Q 40,608 44,608
-      L 791.5549076472139,608
-      Q 795.5549076472139,608 795.5549076472139,612
-      L 795.5549076472139,634
-      Q 795.5549076472139,638 791.5549076472139,638
-      L 44,638
-      Q 40,638 40,634
-      Z
-    " fill="#30363d" />
-      <path d="
-      M 40,612
-      Q 40,608 44,608
-      L 791.5549076472139,608
-      Q 795.5549076472139,608 795.5549076472139,612
-      L 795.5549076472139,634
-      Q 795.5549076472139,638 791.5549076472139,638
-      L 44,638
-      Q 40,638 40,634
-      Z
-    " fill="url(#langGrad5)" />
-      <text x="56" y="629" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="700" letter-spacing="0.5">
-        OTHER
-      </text>
-      <text x="809.5549076472139" y="629" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FFFFFF" filter="url(#textSoftShadow)" font-weight="500">
-        39.4%
-      </text>
-    
+      <line x1="70" y1="320" x2="860" y2="320" stroke="#30363d" stroke-width="1"  /><text x="58" y="324" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">0</text><line x1="70" y1="278" x2="860" y2="278" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" /><text x="58" y="282" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">10</text><line x1="70" y1="236" x2="860" y2="236" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" /><text x="58" y="240" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">20</text><line x1="70" y1="194" x2="860" y2="194" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" /><text x="58" y="198" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">30</text><line x1="70" y1="152" x2="860" y2="152" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" /><text x="58" y="156" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">40</text><line x1="70" y1="110" x2="860" y2="110" stroke="#30363d" stroke-width="1" stroke-dasharray="3 4" /><text x="58" y="114" text-anchor="end" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">50</text>
+      <polygon points="70,320 70,286.4 78.87640449438203,198.2 87.75280898876404,307.4 96.62921348314606,231.8 105.50561797752809,294.8 114.38202247191012,307.4 123.25842696629213,320 132.13483146067415,320 141.01123595505618,320 149.8876404494382,320 158.76404494382024,311.6 167.64044943820224,294.8 176.51685393258427,282.2 185.3932584269663,299 194.2696629213483,248.6 203.14606741573033,320 212.02247191011236,320 220.8988764044944,278 229.77528089887642,320 238.65168539325842,303.2 247.52808988764045,282.2 256.40449438202245,282.2 265.2808988764045,290.6 274.1573033707865,320 283.03370786516854,311.6 291.91011235955057,252.8 300.7865168539326,257 309.6629213483146,320 318.5393258426966,320 327.4157303370786,320 336.29213483146066,320 345.1685393258427,320 354.0449438202247,315.8 362.92134831460675,320 371.7977528089888,278 380.6741573033708,294.8 389.55056179775283,290.6 398.4269662921348,320 407.30337078651684,320 416.17977528089887,320 425.0561797752809,320 433.9325842696629,315.8 442.80898876404495,320 451.685393258427,320 460.56179775280896,320 469.438202247191,315.8 478.314606741573,294.8 487.19101123595505,311.6 496.0674157303371,303.2 504.9438202247191,299 513.8202247191011,320 522.6966292134832,320 531.5730337078652,320 540.4494382022472,320 549.3258426966293,269.6 558.2022471910112,311.6 567.0786516853932,320 575.9550561797753,320 584.8314606741573,290.6 593.7078651685393,278 602.5842696629213,290.6 611.4606741573034,294.8 620.3370786516854,227.6 629.2134831460675,311.6 638.0898876404494,269.6 646.9662921348314,320 655.8426966292135,320 664.7191011235955,257 673.5955056179776,244.4 682.4719101123595,223.39999999999998 691.3483146067416,303.2 700.2247191011236,311.6 709.1011235955057,320 717.9775280898876,320 726.8539325842696,315.8 735.7303370786517,320 744.6067415730337,320 753.4831460674158,315.8 762.3595505617977,252.8 771.2359550561798,269.6 780.1123595505618,240.2 788.9887640449438,294.8 797.8651685393259,118.4 806.7415730337078,236 815.6179775280899,168.8 824.4943820224719,227.6 833.370786516854,290.6 842.2471910112359,189.8 851.1235955056179,299 860,261.2 860,320" fill="url(#areaGradient)" />
+      <polyline points="70,286.4 78.87640449438203,198.2 87.75280898876404,307.4 96.62921348314606,231.8 105.50561797752809,294.8 114.38202247191012,307.4 123.25842696629213,320 132.13483146067415,320 141.01123595505618,320 149.8876404494382,320 158.76404494382024,311.6 167.64044943820224,294.8 176.51685393258427,282.2 185.3932584269663,299 194.2696629213483,248.6 203.14606741573033,320 212.02247191011236,320 220.8988764044944,278 229.77528089887642,320 238.65168539325842,303.2 247.52808988764045,282.2 256.40449438202245,282.2 265.2808988764045,290.6 274.1573033707865,320 283.03370786516854,311.6 291.91011235955057,252.8 300.7865168539326,257 309.6629213483146,320 318.5393258426966,320 327.4157303370786,320 336.29213483146066,320 345.1685393258427,320 354.0449438202247,315.8 362.92134831460675,320 371.7977528089888,278 380.6741573033708,294.8 389.55056179775283,290.6 398.4269662921348,320 407.30337078651684,320 416.17977528089887,320 425.0561797752809,320 433.9325842696629,315.8 442.80898876404495,320 451.685393258427,320 460.56179775280896,320 469.438202247191,315.8 478.314606741573,294.8 487.19101123595505,311.6 496.0674157303371,303.2 504.9438202247191,299 513.8202247191011,320 522.6966292134832,320 531.5730337078652,320 540.4494382022472,320 549.3258426966293,269.6 558.2022471910112,311.6 567.0786516853932,320 575.9550561797753,320 584.8314606741573,290.6 593.7078651685393,278 602.5842696629213,290.6 611.4606741573034,294.8 620.3370786516854,227.6 629.2134831460675,311.6 638.0898876404494,269.6 646.9662921348314,320 655.8426966292135,320 664.7191011235955,257 673.5955056179776,244.4 682.4719101123595,223.39999999999998 691.3483146067416,303.2 700.2247191011236,311.6 709.1011235955057,320 717.9775280898876,320 726.8539325842696,315.8 735.7303370786517,320 744.6067415730337,320 753.4831460674158,315.8 762.3595505617977,252.8 771.2359550561798,269.6 780.1123595505618,240.2 788.9887640449438,294.8 797.8651685393259,118.4 806.7415730337078,236 815.6179775280899,168.8 824.4943820224719,227.6 833.370786516854,290.6 842.2471910112359,189.8 851.1235955056179,299 860,261.2" fill="none" stroke="#39d353" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="70" cy="286.4" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 7: 8</title></circle><circle cx="78.87640449438203" cy="198.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 8: 29</title></circle><circle cx="87.75280898876404" cy="307.4" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 9: 3</title></circle><circle cx="96.62921348314606" cy="231.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 10: 21</title></circle><circle cx="105.50561797752809" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 11: 6</title></circle><circle cx="114.38202247191012" cy="307.4" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 12: 3</title></circle><circle cx="158.76404494382024" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 17: 2</title></circle><circle cx="167.64044943820224" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 18: 6</title></circle><circle cx="176.51685393258427" cy="282.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 19: 9</title></circle><circle cx="185.3932584269663" cy="299" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 20: 5</title></circle><circle cx="194.2696629213483" cy="248.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 21: 17</title></circle><circle cx="220.8988764044944" cy="278" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 24: 10</title></circle><circle cx="238.65168539325842" cy="303.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 26: 4</title></circle><circle cx="247.52808988764045" cy="282.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 27: 9</title></circle><circle cx="256.40449438202245" cy="282.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 28: 9</title></circle><circle cx="265.2808988764045" cy="290.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Sep 29: 7</title></circle><circle cx="283.03370786516854" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 1: 2</title></circle><circle cx="291.91011235955057" cy="252.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 2: 16</title></circle><circle cx="300.7865168539326" cy="257" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 3: 15</title></circle><circle cx="354.0449438202247" cy="315.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 9: 1</title></circle><circle cx="371.7977528089888" cy="278" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 11: 10</title></circle><circle cx="380.6741573033708" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 12: 6</title></circle><circle cx="389.55056179775283" cy="290.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 13: 7</title></circle><circle cx="433.9325842696629" cy="315.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 18: 1</title></circle><circle cx="469.438202247191" cy="315.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 22: 1</title></circle><circle cx="478.314606741573" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 23: 6</title></circle><circle cx="487.19101123595505" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 24: 2</title></circle><circle cx="496.0674157303371" cy="303.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 25: 4</title></circle><circle cx="504.9438202247191" cy="299" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 26: 5</title></circle><circle cx="549.3258426966293" cy="269.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Oct 31: 12</title></circle><circle cx="558.2022471910112" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 1: 2</title></circle><circle cx="584.8314606741573" cy="290.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 4: 7</title></circle><circle cx="593.7078651685393" cy="278" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 5: 10</title></circle><circle cx="602.5842696629213" cy="290.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 6: 7</title></circle><circle cx="611.4606741573034" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 7: 6</title></circle><circle cx="620.3370786516854" cy="227.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 8: 22</title></circle><circle cx="629.2134831460675" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 9: 2</title></circle><circle cx="638.0898876404494" cy="269.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 10: 12</title></circle><circle cx="664.7191011235955" cy="257" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 13: 15</title></circle><circle cx="673.5955056179776" cy="244.4" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 14: 18</title></circle><circle cx="682.4719101123595" cy="223.39999999999998" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 15: 23</title></circle><circle cx="691.3483146067416" cy="303.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 16: 4</title></circle><circle cx="700.2247191011236" cy="311.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 17: 2</title></circle><circle cx="726.8539325842696" cy="315.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 20: 1</title></circle><circle cx="753.4831460674158" cy="315.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 23: 1</title></circle><circle cx="762.3595505617977" cy="252.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 24: 16</title></circle><circle cx="771.2359550561798" cy="269.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 25: 12</title></circle><circle cx="780.1123595505618" cy="240.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 26: 19</title></circle><circle cx="788.9887640449438" cy="294.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 27: 6</title></circle><circle cx="797.8651685393259" cy="118.4" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 28: 48</title></circle><circle cx="806.7415730337078" cy="236" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 29: 20</title></circle><circle cx="815.6179775280899" cy="168.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Nov 30: 36</title></circle><circle cx="824.4943820224719" cy="227.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Dec 1: 22</title></circle><circle cx="833.370786516854" cy="290.6" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Dec 2: 7</title></circle><circle cx="842.2471910112359" cy="189.8" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Dec 3: 31</title></circle><circle cx="851.1235955056179" cy="299" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Dec 4: 5</title></circle><circle cx="860" cy="261.2" r="3.5" fill="#39d353" stroke="#0d1117" stroke-width="2"><title>Dec 5: 14</title></circle>
+      <text x="860" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Dec 5</text><text x="797.8651685393259" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Nov 28</text><text x="735.7303370786517" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Nov 21</text><text x="673.5955056179776" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Nov 14</text><text x="611.4606741573034" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Nov 7</text><text x="549.3258426966293" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Oct 31</text><text x="487.19101123595505" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Oct 24</text><text x="425.0561797752809" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Oct 17</text><text x="362.92134831460675" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Oct 10</text><text x="300.7865168539326" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Oct 3</text><text x="238.65168539325842" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Sep 26</text><text x="176.51685393258427" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Sep 19</text><text x="114.38202247191012" y="342" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#8b949e">Sep 12</text>
     </svg>
   

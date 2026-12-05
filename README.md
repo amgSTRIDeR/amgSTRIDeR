@@ -99,14 +99,11 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-<details>
-<summary>📚 Training</summary>
+## 📚 Training
 
 - Anthropic: Building with the Claude API · MCP (Intro & Advanced) · Agent Skills · Claude Code in Action
-- RS School: JavaScript/Front-end · Angular · Node.js · AWS Cloud Developer
+- RS School: [JavaScript/Front-end](https://app.rs.school/certificate/wnsqzdna) · [Angular](https://app.rs.school/certificate/3jeezxre) · [Node.js](https://app.rs.school/certificate/3z53ui4z) · [AWS Cloud Developer](https://app.rs.school/certificate/wwxm5alu)
 - Netology: JavaScript Programmer
-
-</details>
 
 ---
 
@@ -129,43 +126,43 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
          <strong>Steam Doma</strong> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a> ·
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Frontend">Frontend</a> · 
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Backend">Backend</a> ·
-         <a href="https://steamdoma.store">Live demo</a><br/>
+         <a href="https://steamdoma.store">Live demo</a><br/><br/>
          <img src="docs/thumbnails/steamdoma.gif" alt="Steam Doma preview" width="100%"/><br/>
-         Team educational gaming marketplace with a searchable catalog, filters, sorting, pagination, and a shopping cart. CI/CD pipelines are configured, and the application is deployed on Azure.<br/>
+         Team educational gaming marketplace with a searchable catalog, filters, sorting, pagination, and a shopping cart. CI/CD pipelines are configured, and the application is deployed on Azure.<br/><br/>
          <img src="https://img.shields.io/badge/React-61DAFB?style=flat&amp;logo=react&amp;logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&amp;logo=graphql&amp;logoColor=white" alt="GraphQL"/> <img src="https://img.shields.io/badge/Apollo%20Client-311C87?style=flat&amp;logo=apollographql&amp;logoColor=white" alt="Apollo Client"/> <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&amp;logo=reactivex&amp;logoColor=white" alt="RxJS"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&amp;logo=docker&amp;logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure"/></sub>
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/rsschool-nuggens"><strong>Nuggens</strong></a> · <a href="https://resilient-crepe-e3ac46.netlify.app/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/rsschool-nuggens"><strong>Nuggens</strong></a> · <a href="https://resilient-crepe-e3ac46.netlify.app/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/nuggens.gif" alt="Nuggens preview" width="100%"/><br/>
-         Educational nutrition-tracking app created for the RS School Landing Page task. Browse and search products and track daily nutrition.<br/>
+         Educational nutrition-tracking app created for the RS School Landing Page task. Browse and search products and track daily nutrition.<br/><br/>
          <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/Handlebars-F0772B?style=flat&amp;logo=handlebarsdotjs&amp;logoColor=white" alt="Handlebars"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/Sass-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="Sass"/> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat&amp;logo=eslint&amp;logoColor=white" alt="ESLint"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat&amp;logo=prettier&amp;logoColor=black" alt="Prettier"/></sub>
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/country-search"><strong>Country Search</strong></a> · <a href="https://amgstrider.github.io/country-search/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/country-search"><strong>Country Search</strong></a> · <a href="https://amgstrider.github.io/country-search/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/country-search.gif" alt="Country Search preview" width="100%"/><br/>
-         Country search in a retro terminal interface with debounced requests, cancellation, search history, cached results, and detailed country dossiers.<br/>
+         Country search in a retro terminal interface with debounced requests, cancellation, search history, cached results, and detailed country dossiers.<br/><br/>
          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat&amp;logo=webpack&amp;logoColor=black" alt="Webpack"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat&amp;logo=eslint&amp;logoColor=white" alt="ESLint"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat&amp;logo=prettier&amp;logoColor=black" alt="Prettier"/></sub>
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/bulls-and-cows"><strong>Bulls and Cows</strong></a> · <a href="https://amgstrider.github.io/bulls-and-cows/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/bulls-and-cows"><strong>Bulls and Cows</strong></a> · <a href="https://amgstrider.github.io/bulls-and-cows/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/bulls-and-cows.gif" alt="Bulls and cows preview" width="100%"/><br/>
-         A configurable number-guessing game with multiple numeral systems, secret-length settings, guess history, timing, and local records.<br/>
+         A configurable number-guessing game with multiple numeral systems, secret-length settings, guess history, timing, and local records.<br/><br/>
          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat&amp;logo=webpack&amp;logoColor=black" alt="Webpack"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat&amp;logo=eslint&amp;logoColor=white" alt="ESLint"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat&amp;logo=prettier&amp;logoColor=black" alt="Prettier"/></sub>
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/memory-game"><strong>Memory Gallery</strong></a> · <a href="https://amgstrider.github.io/memory-game/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/memory-game"><strong>Memory Gallery</strong></a> · <a href="https://amgstrider.github.io/memory-game/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/memory-game.gif" alt="Memory game preview" width="100%"/><br/>
-         A memory matching game featuring artwork by Olga Ovchinnikova, with move tracking, instant restarts, and a local top-10 leaderboard.<br/>
+         A memory matching game featuring artwork by Olga Ovchinnikova, with move tracking, instant restarts, and a local top-10 leaderboard.<br/><br/>
          <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&amp;logo=css3&amp;logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/localStorage-555555?style=flat" alt="localStorage"/></sub>
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/ovchinnikova.art"><strong>OvchinnikovaArt</strong></a> · <a href="https://amgstrider.github.io/ovchinnikova.art/">Live demo</a><br/>
+         <a href="https://github.com/amgSTRIDeR/ovchinnikova.art"><strong>OvchinnikovaArt</strong></a> · <a href="https://amgstrider.github.io/ovchinnikova.art/">Live demo</a><br/><br/>
          <img src="docs/thumbnails/ovchinnikova-art.gif" alt="Ovchinnikova art preview" width="100%"/><br/>
-         Personal project: an Angular-based online art gallery with responsive layouts, artwork details, and stories behind the paintings.<br/>
+         Personal project: an Angular-based online art gallery with responsive layouts, artwork details, and stories behind the paintings.<br/><br/>
          <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&amp;logo=reactivex&amp;logoColor=white" alt="RxJS"/> <img src="https://img.shields.io/badge/Express-000000?style=flat&amp;logo=express&amp;logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/></sub>
       </td>
    </tr>
@@ -177,60 +174,60 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 <table>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/Angular_YouTube-Client"><strong>1. Angular YouTube Client</strong></a> · <a href="https://amgstrider.github.io/Angular_YouTube-Client/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/Angular_YouTube-Client"><strong>1. Angular YouTube Client</strong></a> · <a href="https://amgstrider.github.io/Angular_YouTube-Client/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/angular-youtube-client.gif" alt="Angular YouTube Client preview" width="100%"/><br/>
          Educational Angular 15 YouTube client (RS School): search, sorting/filtering, detailed view, custom cards, auth guards, NgRx, Angular Material.
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/RS_React"><strong>2. RS React</strong></a> · <a href="https://amgstrider.github.io/RS_React/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/RS_React"><strong>2. RS React</strong></a> · <a href="https://amgstrider.github.io/RS_React/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/rs-react.gif" alt="RS React preview" width="100%"/><br/>
          Educational React project - RS School course assignments and practice.
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/songbird"><strong>3. Songbird</strong></a> · <a href="https://amgstrider.github.io/songbird/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/songbird"><strong>3. Songbird</strong></a> · <a href="https://amgstrider.github.io/songbird/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/songbird.gif" alt="Songbird preview" width="100%"/><br/>
          Songbird - Can you name that game? A musical quiz game challenging players to identify video games by their iconic soundtracks and theme songs.
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/shelter"><strong>4. Shelter</strong></a> · <a href="https://amgstrider.github.io/shelter/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/shelter"><strong>4. Shelter</strong></a> · <a href="https://amgstrider.github.io/shelter/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/Shelter.gif" alt="Shelter preview" width="100%"/><br/>
          Educational project: responsive website for "Cozy House" animal shelter. Practice in HTML, CSS, and JavaScript layout development.
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/online-zoo"><strong>5. Online Zoo</strong></a> · <a href="https://amgstrider.github.io/online-zoo/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/online-zoo"><strong>5. Online Zoo</strong></a> · <a href="https://amgstrider.github.io/online-zoo/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/online-zoo.gif" alt="Online Zoo preview" width="100%"/><br/>
          Educational web project featuring an online zoo platform with animal information, live stream previews, and donation system. Built with vanilla JavaScript, SCSS, and Webpack.
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/minesweeper"><strong>6. Minesweeper</strong></a> · <a href="https://amgstrider.github.io/minesweeper/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/minesweeper"><strong>6. Minesweeper</strong></a> · <a href="https://amgstrider.github.io/minesweeper/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/minesweeper.gif" alt="Minesweeper preview" width="100%"/><br/>
          Classic Minesweeper game recreation with timer, flag system, and customizable grid sizes.
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/momentum"><strong>7. Momentum</strong></a> · <a href="https://amgstrider.github.io/momentum/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/momentum"><strong>7. Momentum</strong></a> · <a href="https://amgstrider.github.io/momentum/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/momento.gif" alt="Momentum preview" width="100%"/><br/>
          A feature-rich productivity dashboard with music player, todo list, weather widget, and daily quotes. Built with vanilla JavaScript.
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/travel"><strong>8. Travel</strong></a> · <a href="https://amgstrider.github.io/travel/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/travel"><strong>8. Travel</strong></a> · <a href="https://amgstrider.github.io/travel/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/Travel.gif" alt="Travel preview" width="100%"/><br/>
          A small travel-themed web app built with vanilla JavaScript and SCSS.
       </td>
    </tr>
    <tr>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/EldritchHorror_codejam"><strong>9. Eldritch Horror Codejam</strong></a> · <a href="https://amgstrider.github.io/EldritchHorror_codejam/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/>
+         <a href="https://github.com/amgSTRIDeR/EldritchHorror_codejam"><strong>9. Eldritch Horror Codejam</strong></a> · <a href="https://amgstrider.github.io/EldritchHorror_codejam/">Demo</a> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a><br/><br/>
          <img src="docs/thumbnails/EldritchHorror.gif" alt="Eldritch Horror Codejam preview" width="100%"/><br/>
          Deck builder and manager for the Eldritch Horror board game, created during a code jam.
       </td>
       <td width="50%" valign="top">
-         <a href="https://github.com/amgSTRIDeR/Linear_Function"><strong>10. Linear Function</strong></a> · <a href="https://amgstrider.github.io/Linear_Function/">Demo</a><br/>
+         <a href="https://github.com/amgSTRIDeR/Linear_Function"><strong>10. Linear Function</strong></a> · <a href="https://amgstrider.github.io/Linear_Function/">Demo</a><br/><br/>
          <img src="docs/thumbnails/linear.svg" alt="Linear Function preview" width="100%"/><br/>
          Web-based calculator for generating responsive CSS calc() functions using linear interpolation between viewport widths and pixel values.
       </td>
