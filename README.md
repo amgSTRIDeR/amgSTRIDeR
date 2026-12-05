@@ -24,7 +24,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 🔧 Tech Stack
+## <img src="docs/icons/tech-stack.svg" width="24" height="24" alt="" /> Tech Stack
 
 ### Frontend
 
@@ -117,7 +117,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ---
 
-## 🚀 Selected Projects — 2026
+## <img src="docs/icons/projects.svg" width="24" height="24" alt="" /> Selected Projects — 2026
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
@@ -168,7 +168,7 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
    </tr>
 </table>
 
-## 🚀 RS School projects (2022–2023)
+## <img src="docs/icons/rs-projects.svg" width="24" height="24" alt="" /> RS School projects (2022–2023)
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
