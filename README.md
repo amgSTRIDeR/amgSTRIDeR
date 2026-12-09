@@ -129,6 +129,14 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 <table>
    <tr>
       <td width="50%" valign="top">
+         <strong>ApplyMeter</strong> ·
+         <a href="https://github.com/amgSTRIDeR/ApplyMeter">GitHub</a> ·
+         <a href="https://chromewebstore.google.com/detail/applymeter-%E2%80%94-job-search-t/ddmnelbdlmkbhhgeckdkbmebgepjdhfp">Chrome Web Store</a><br/><span style="display:block;height:6px;line-height:6px"></span>
+         <img src="docs/thumbnails/applymeter.gif" alt="ApplyMeter preview" width="100%"/><br/>
+         Local-first Chrome extension for tracking job search activity or any custom metric in one click: applications, interviews, offers and rejections, with an activity chart, conversion funnels, a toolbar badge counter, keyboard shortcuts and JSON backup. No account or backend, and no data leaves the browser.<br/><span style="display:block;height:6px;line-height:6px"></span>
+         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&amp;logo=reactivex&amp;logoColor=white" alt="RxJS"/> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat&amp;logo=chartdotjs&amp;logoColor=white" alt="Chart.js"/> <img src="https://img.shields.io/badge/Chrome%20Extension%20MV3-4285F4?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension MV3"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat&amp;logo=sass&amp;logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/esbuild-FFCF00?style=flat&amp;logo=esbuild&amp;logoColor=black" alt="esbuild"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&amp;logo=playwright&amp;logoColor=white" alt="Playwright"/>
+      </td>
+      <td width="50%" valign="top">
          <strong>Steam Doma</strong> <a href="https://rs.school/"><img align="right" src="docs/thumbnails/rss_logo.png" alt="RS School" height="18"/></a> ·
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Frontend">Frontend</a> · 
          <a href="https://github.com/amgSTRIDeR/Steam-Doma-Backend">Backend</a> ·
