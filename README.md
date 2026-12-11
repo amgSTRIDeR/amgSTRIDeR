@@ -124,7 +124,7 @@ now building local-first AI tools with the **Claude API**, **Model Context Proto
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/stats.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/stats-light.svg">
-  <img alt="GitHub Stats" src="docs/stats.svg">
+  <img alt="GitHub contributions" src="docs/stats.svg">
 </picture>
 <!-- stats end -->
 
@@ -276,8 +276,8 @@ now building local-first AI tools with the **Claude API**, **Model Context Proto
 [![CodeWars](https://www.codewars.com/users/amgstrider/badges/large)](https://www.codewars.com/users/amgstrider)
 
 <!-- leetcode start -->
-[![LeetCode](https://img.shields.io/badge/LeetCode-128%2F4114%20Solved-FFB81C?style=for-the-badge&logo=leetcode)](https://leetcode.com/amgSTRIDeR)
-[![Easy](https://img.shields.io/badge/Easy-53%2F976-00AF9B?style=for-the-badge)](https://leetcode.com/amgSTRIDeR) [![Medium](https://img.shields.io/badge/Medium-61%2F2148-FFB800?style=for-the-badge)](https://leetcode.com/amgSTRIDeR) [![Hard](https://img.shields.io/badge/Hard-14%2F990-FF375F?style=for-the-badge)](https://leetcode.com/amgSTRIDeR)
+[![LeetCode](https://img.shields.io/badge/LeetCode-128%2F4138%20Solved-FFB81C?style=for-the-badge&logo=leetcode)](https://leetcode.com/amgSTRIDeR)
+[![Easy](https://img.shields.io/badge/Easy-53%2F979-00AF9B?style=for-the-badge)](https://leetcode.com/amgSTRIDeR) [![Medium](https://img.shields.io/badge/Medium-61%2F2160-FFB800?style=for-the-badge)](https://leetcode.com/amgSTRIDeR) [![Hard](https://img.shields.io/badge/Hard-14%2F999-FF375F?style=for-the-badge)](https://leetcode.com/amgSTRIDeR)
 <!-- leetcode end -->
 
 ![LeetCode Badges](docs/thumbnails/leetcode.svg)
