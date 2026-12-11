@@ -2,10 +2,10 @@
 
 **Software Engineer · Angular & TypeScript · AI & Agentic Development**
 
-I build fast, maintainable web apps and AI-powered developer tools.
+I build fast, maintainable web apps and LLM-powered developer tools.
 In web development since 2022: freelance first, then **EPAM Systems** (2023–2026),
 shipping enterprise software for **SAP.com**;
-now focused on LLM applications with the **Claude API** and **Model Context Protocol (MCP)**.
+now building local-first AI tools with the **Claude API**, **Model Context Protocol (MCP)**, **Ollama** and agentic workflows.
 
 <img src="docs/icons/location.svg" width="18" height="18" alt="" /> [Montevideo], Uruguay (UTC-3) · <img src="docs/icons/remote.svg" width="18" height="18" alt="" /> Open to remote roles ·
 [LinkedIn](https://www.linkedin.com/in/aleksei-ovchinnikov/) ·
@@ -49,6 +49,8 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Typer](https://img.shields.io/badge/Typer-555555?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### Databases
@@ -72,6 +74,8 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Karma](https://img.shields.io/badge/Karma-56C5A8?style=for-the-badge&logo=karma&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Hypothesis](https://img.shields.io/badge/Hypothesis-555555?style=for-the-badge)
 
 ### Cloud & Development Tools
 
@@ -90,6 +94,9 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-555555?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-555555?style=for-the-badge)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-555555?style=for-the-badge)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
@@ -127,6 +134,18 @@ now focused on LLM applications with the **Claude API** and **Model Context Prot
 
 <!--suppress HtmlDeprecatedAttribute -->
 <table>
+   <tr>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/Codalado"><strong>Codalado</strong></a><br/><span style="display:block;height:6px;line-height:6px"></span>
+         Local-first AI coding assistant (CLI). A local model routes each request to deterministic tools, local inference or an external LLM; cloud calls go through a gateway with secret redaction, cost estimate and explicit approval. Tool calling with an allowlist, validated structured outputs, tree-sitter + BM25 code search, ~400 tests including property-based ones.<br/><span style="display:block;height:6px;line-height:6px"></span>
+         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat&amp;logo=ollama&amp;logoColor=white" alt="Ollama"/> <img src="https://img.shields.io/badge/LiteLLM-555555?style=flat" alt="LiteLLM"/> <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat&amp;logo=anthropic&amp;logoColor=white" alt="Claude API"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&amp;logo=pydantic&amp;logoColor=white" alt="Pydantic"/> <img src="https://img.shields.io/badge/Typer-555555?style=flat" alt="Typer"/> <img src="https://img.shields.io/badge/tree--sitter-555555?style=flat" alt="tree-sitter"/> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&amp;logo=pytest&amp;logoColor=white" alt="pytest"/> <img src="https://img.shields.io/badge/Hypothesis-555555?style=flat" alt="Hypothesis"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"/>
+      </td>
+      <td width="50%" valign="top">
+         <a href="https://github.com/amgSTRIDeR/Sabiobra"><strong>Sabiobra</strong></a><br/><span style="display:block;height:6px;line-height:6px"></span>
+         Local-first AI assistant for job applications in Chrome. LLM job analysis with an explainable fit score, local (Ollama) or opt-in cloud models per action, prompt caching, per-stage cost tracking, Zod-validated outputs and evals.<br/><span style="display:block;height:6px;line-height:6px"></span>
+         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat&amp;logo=react&amp;logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/WXT-555555?style=flat" alt="WXT"/> <img src="https://img.shields.io/badge/Chrome%20Extension%20MV3-4285F4?style=flat&amp;logo=googlechrome&amp;logoColor=white" alt="Chrome Extension MV3"/> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat&amp;logo=zod&amp;logoColor=white" alt="Zod"/> <img src="https://img.shields.io/badge/Dexie-555555?style=flat" alt="Dexie"/> <img src="https://img.shields.io/badge/pnpm-F69220?style=flat&amp;logo=pnpm&amp;logoColor=white" alt="pnpm"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&amp;logo=vitest&amp;logoColor=white" alt="Vitest"/> <img src="https://img.shields.io/badge/Anthropic%20SDK-D97757?style=flat&amp;logo=anthropic&amp;logoColor=white" alt="Anthropic SDK"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat&amp;logo=ollama&amp;logoColor=white" alt="Ollama"/>
+      </td>
+   </tr>
    <tr>
       <td width="50%" valign="top">
          <strong>ApplyMeter</strong> ·
